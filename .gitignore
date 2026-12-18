@@ -1,0 +1,8 @@
+# Python ve Jupyter'in otomatik oluşturduğu geçici dosyalar
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+.claude/
+
+# Telefondan gelen ham fotograflar: icinde konum (GPS) bilgisi var
+veri/ham_heic/
