@@ -1,7 +1,7 @@
 # yardimci.py
 # Çamaşır etiketi okuma projesinin son hâli: 01-04 numaralı notebook'larda
 # adım adım anlatılan fonksiyonların hepsi burada toplanmıştır.
-# 05 ve 06 numaralı notebook'lar bu dosyayı "import yardimci" ile kullanır.
+# 05, 06 ve 07 numaralı notebook'lar bu dosyayı "import yardimci" ile kullanır.
 
 import os
 import cv2

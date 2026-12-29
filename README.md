@@ -29,7 +29,10 @@ Etiketteki semboller herkesin bildiği şeyler değil: üçgen ne demek, ütüde
 | Üçgen | Ağartma | çarpı (ağartıcı kullanılmaz) |
 | Kare içinde daire | Kurutma makinesi | çarpı, nokta sayısı (ısı) |
 | Ütü | Ütüleme | çarpı, nokta sayısı (110 / 150 / 200 °C) |
-| Daire | Profesyonel temizleme | çarpı (kuru temizleme yapılmaz) |
+| Daire | Profesyonel temizleme | çarpı (kuru temizleme yapılmaz), içindeki P harfi çarpı sanılmaz |
+| Leğen içinde el | Sadece elde yıkama | (07'de eklendi) |
+| Kare içinde yatay çizgi | Sererek kurutma | (07'de eklendi) |
+| Kare içinde dikey çizgi | Asarak kurutma | (07'de eklendi) |
 
 ## Yöntem
 
